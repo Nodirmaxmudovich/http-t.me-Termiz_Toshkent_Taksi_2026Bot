@@ -355,6 +355,7 @@ async def order_seats(message: Message, state: FSMContext):
 
     await state.set_state(OrderForm.pickup)
 
-    await message.answer(
+        await message.answer(
         "📍 Qayerdan olib ketish kerak?\n"
-       
+        "Manzilni yozing."
+    )
